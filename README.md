@@ -12,6 +12,16 @@ Faro es una aplicación de finanzas personales para Windows x64. Tus cuentas, mo
 
 Necesitas Windows 10 u 11 x64, .NET Framework 4.8 y Microsoft Edge WebView2. El instalador carece de certificado comercial de Windows. Comprueba el origen de la descarga y la huella SHA-256 que figura en la versión publicada.
 
+## Recuperar una copia de MiAppFinanzas
+
+Desde Faro 1.4.3 puedes importar archivos `.mifinanzas` de las versiones 1 y 2 de MiAppFinanzas. Si una importación falló, vuelve a elegir el archivo original después de actualizar Faro.
+
+1. Pulsa **Recuperar una copia** en la bienvenida o entra en **Ajustes → Copias y datos → Importar MiAppFinanzas**.
+2. Deja en blanco la contraseña de la copia y elige **Elegir archivo y verificar**. Si usabas bloqueo de acceso, Faro conserva su propia contraseña o te pide crear una.
+3. Revisa los recuentos antes de confirmar. **La importación sustituye los datos del perfil.** Si ya tienes cuentas, Faro guarda antes una copia local. Actualizar el programa por sí solo conserva tus datos.
+
+Las deudas y los cobros liquidados aparecen en **Deudas y cobros → Historial**. Las series retiradas conservan sus movimientos sin generar nuevas cuotas. Guarda el original en privado y crea una copia portátil cifrada de Faro. El archivo antiguo contiene datos en texto legible.
+
 ## Actualizaciones
 
 Si tienes Faro 1.4.0 o una versión anterior, instala la versión actual desde el ZIP una vez. La versión 1.4.1 corrige la conexión del actualizador con GitHub en Windows.
