@@ -14,7 +14,9 @@ Necesitas Windows 10 u 11 x64, .NET Framework 4.8 y Microsoft Edge WebView2. El 
 
 ## Actualizaciones
 
-Desde la versión 1.4, Faro muestra **Actualizar Faro** en la parte inferior izquierda cuando detecta una nueva versión. Puedes ver las novedades y decidir cuándo instalarla. Faro verifica la firma de la actualización, comprueba el instalador y guarda una copia cifrada en tu equipo antes de reiniciarse.
+Si tienes Faro 1.4.0 o una versión anterior, instala la versión actual desde el ZIP una vez. La versión 1.4.1 corrige la conexión del actualizador con GitHub en Windows.
+
+Faro muestra **Actualizar Faro** en la parte inferior izquierda cuando detecta una nueva versión. Puedes ver las novedades y decidir cuándo instalarla. Faro verifica la firma de la actualización, comprueba el instalador y guarda una copia cifrada en tu equipo antes de reiniciarse.
 
 En **Ajustes → Actualizaciones** puedes buscar versiones y desactivar la comprobación automática. La consulta a GitHub no incluye información financiera.
 
