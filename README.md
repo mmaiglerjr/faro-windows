@@ -12,6 +12,20 @@ Faro es una aplicación de finanzas personales para Windows x64. Tus cuentas, mo
 
 Necesitas Windows 10 u 11 x64, .NET Framework 4.8 y Microsoft Edge WebView2. El instalador carece de certificado comercial de Windows. Comprueba el origen de la descarga y la huella SHA-256 que figura en la versión publicada.
 
+## Usar tus cuentas en otro ordenador
+
+Faro funciona sin conexión. Desde la versión 1.5.0 puedes activar OneDrive si quieres tener tus datos en más de un equipo.
+
+1. En el primer PC abre **Ajustes → OneDrive → Conectar OneDrive**. Usa tu cuenta personal de Microsoft y crea una clave para cifrar tus datos. Guarda esa clave en un lugar seguro.
+2. Espera a que aparezca **Sincronizado**. En el segundo PC elige **Abrir desde OneDrive** y utiliza la misma cuenta y clave.
+3. Revisa las cuentas y los movimientos antes de confirmar. Si el ordenador ya tenía datos, Faro conserva una copia local antes de sustituirlos.
+
+La conexión a través del navegador permite usar Faro sin instalar el cliente de OneDrive. Basta una cuenta personal gratuita con [espacio disponible](https://support.microsoft.com/es-es/onedrive/microsoft-storage-quotas). Cada usuario guarda la copia cifrada en su propia cuenta. La sincronización también comparte las eliminaciones, por lo que conviene conservar una copia portátil independiente.
+
+## Cambiar el tema
+
+En **Ajustes → General** puedes elegir Claro, Oscuro u **Original**. Original recupera el fondo azul marino, las tarjetas azul pizarra y la gráfica turquesa de MiAppFinanzas. Cada equipo recuerda su propia elección.
+
 ## Recuperar una copia de MiAppFinanzas
 
 Desde Faro 1.4.3 puedes importar archivos `.mifinanzas` de las versiones 1 y 2 de MiAppFinanzas. Si una importación falló, vuelve a elegir el archivo original después de actualizar Faro.
