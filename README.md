@@ -1,2 +1,21 @@
-# faro-windows
-Faro para Windows. Instaladores y actualizaciones de finanzas personales.
+# Faro para Windows
+
+Faro es una aplicación de finanzas personales para Windows x64. Tus cuentas, movimientos y documentos se guardan en tu equipo.
+
+[**Descargar Faro completo en ZIP**](https://github.com/mmaiglerjr/faro-windows/releases/latest/download/Faro-Windows-x64.zip) · [Descargar solo el instalador](https://github.com/mmaiglerjr/faro-windows/releases/latest/download/Faro-Setup.exe) · [Novedades y versiones](https://github.com/mmaiglerjr/faro-windows/releases)
+
+## Instalación
+
+1. Si ya tienes Faro, guarda los cambios y cierra sus ventanas.
+2. Extrae el ZIP y abre **Faro-Setup.exe**. El archivo **LEEME.txt** contiene la guía de uso y recuperación.
+3. Abre Faro desde Inicio. Si ya lo usabas con el mismo usuario de Windows, conservarás tus datos.
+
+Necesitas Windows 10 u 11 x64, .NET Framework 4.8 y Microsoft Edge WebView2. El instalador carece de certificado comercial de Windows. Comprueba el origen de la descarga y la huella SHA-256 que figura en la versión publicada.
+
+## Actualizaciones
+
+Desde la versión 1.4, Faro muestra **Actualizar Faro** en la parte inferior izquierda cuando detecta una nueva versión. Puedes ver las novedades y decidir cuándo instalarla. Faro verifica la firma de la actualización, comprueba el instalador y guarda una copia cifrada en tu equipo antes de reiniciarse.
+
+En **Ajustes → Actualizaciones** puedes buscar versiones y desactivar la comprobación automática. La consulta a GitHub no incluye información financiera.
+
+Este repositorio solo distribuye las versiones compiladas. El código fuente es privado. Los archivos automáticos de código fuente que genera GitHub contienen únicamente esta página.
